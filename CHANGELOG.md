@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.72 — moteur AxiorHub Pilote 5.6.113
+
+- Moteur 5.6.113 : style « Épuré » par défaut, notes et réunions, comptes et conversations d’Open WebUI reliés à AxiorHub, valeurs et déontologie de l’IA (serment de l’avocat), Ordalie par le navigateur supervisé (poste), outils RGPD (participants informés avant tout enregistrement, données et conservation sans suppression automatique, données d’une personne, journal des envois vers l’extérieur), correctifs de sécurité des relectures. Détail dans le journal d’AxiorHub Pilote 5.6.113.
+
 ## 0.1.71 — moteur AxiorHub Pilote 5.6.112
 
 - Moteur 5.6.112 : correctif de sécurité (mise à jour recommandée) — une session ouverte dans le navigateur ignore désormais tout en-tête « Authorization: Bearer » ; avant, une personne connectée avec un rôle ordinaire pouvait obtenir les actions de l'administrateur.
