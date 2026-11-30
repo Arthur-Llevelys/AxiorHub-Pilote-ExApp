@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.73 — moteur AxiorHub Pilote 5.6.114
+
+- Moteur 5.6.114 : corrections relevées après la 5.6.113 (page Dossiers, API du tableau de bord, icône, Talk sur un poste, marqueurs du connecteur Claude attribués un par un, appels de l’outil Open WebUI limités pour ne plus bloquer l’interface) ; outil Open WebUI « AxiorHub essentiel », dictée d’Open WebUI plafonnée, modèle par défaut imposable ; Open WebUI installable sur les postes Windows et Ubuntu, avec synchronisation des conversations vers le cabinet (fonctions de poste, pas de cette application).
+
 ## 0.1.72 — moteur AxiorHub Pilote 5.6.113
 
 - Moteur 5.6.113 : style « Épuré » par défaut, notes et réunions, comptes et conversations d’Open WebUI reliés à AxiorHub, valeurs et déontologie de l’IA (serment de l’avocat), Ordalie par le navigateur supervisé (poste), outils RGPD (participants informés avant tout enregistrement, données et conservation sans suppression automatique, données d’une personne, journal des envois vers l’extérieur), correctifs de sécurité des relectures. Détail dans le journal d’AxiorHub Pilote 5.6.113.
