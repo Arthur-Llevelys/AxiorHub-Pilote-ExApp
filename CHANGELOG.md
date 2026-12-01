@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.74 — moteur AxiorHub Pilote 5.6.115
+
+- Moteur 5.6.115 : pages pensées pour l’avocat (mode simple par défaut, détails techniques sur demande dans Mon compte, pages qui ne remontent plus seules et tiennent dans un écran, Missions en liste et détail) ; demande sans dossier possible, avec « Sans dossier », « Autre dossier », « Créer un dossier » et « Rattacher » ; lancement en un clic ; envoi programmé depuis À relire, « Répondre plus tard », relance préparée en brouillon si pas de réponse, réponses types en brouillon ; repères [[…]] bloquants à l’envoi ; Conversations IA : explication et ligne de configuration à la place du cadre gris. Rien n’est envoyé sans validation humaine.
+
 ## 0.1.73 — moteur AxiorHub Pilote 5.6.114
 
 - Moteur 5.6.114 : corrections relevées après la 5.6.113 (page Dossiers, API du tableau de bord, icône, Talk sur un poste, marqueurs du connecteur Claude attribués un par un, appels de l’outil Open WebUI limités pour ne plus bloquer l’interface) ; outil Open WebUI « AxiorHub essentiel », dictée d’Open WebUI plafonnée, modèle par défaut imposable ; Open WebUI installable sur les postes Windows et Ubuntu, avec synchronisation des conversations vers le cabinet (fonctions de poste, pas de cette application).
