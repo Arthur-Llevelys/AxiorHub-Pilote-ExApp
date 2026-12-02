@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.75 — moteur AxiorHub Pilote 5.6.116
+
+- Moteur 5.6.116 : les courriels volumineux et les courriels faits d’images s’ouvrent (texte aussitôt, pièces jointes une à une), « Répondre avec l’IA » guidé qui propose trois créneaux libres tirés de l’agenda sans conflit (revérifiés à l’envoi), page Courriels simplifiée (barre sur une ligne, « Classer… », « Filtrer ▾ »), messages d’erreur en clair, dossiers en cours en projets Open WebUI avec instructions remplies par AxiorHub.
+
 ## 0.1.74 — moteur AxiorHub Pilote 5.6.115
 
 - Moteur 5.6.115 : pages pensées pour l’avocat (mode simple par défaut, détails techniques sur demande dans Mon compte, pages qui ne remontent plus seules et tiennent dans un écran, Missions en liste et détail) ; demande sans dossier possible, avec « Sans dossier », « Autre dossier », « Créer un dossier » et « Rattacher » ; lancement en un clic ; envoi programmé depuis À relire, « Répondre plus tard », relance préparée en brouillon si pas de réponse, réponses types en brouillon ; repères [[…]] bloquants à l’envoi ; Conversations IA : explication et ligne de configuration à la place du cadre gris. Rien n’est envoyé sans validation humaine.
