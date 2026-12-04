@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.76 — moteur AxiorHub Pilote 5.6.117
+
+- Moteur 5.6.117 : Explorateur de fichiers (arborescence, cases, actions comme sous Windows, corbeille avec restauration, suppression définitive en deux validations), signature de plusieurs PDF (Yousign, DocuSign, Documenso, Certificat24, SignaturePDF), « Vérifier les parties » auprès des registres (Recherche d’entreprises, Infogreffe, BODACC), pièces au soutien d’un acte sur demande, courriels résumés et classés automatiquement avec annulation, avatars animés avec prénom, vue « Revue » des documents.
+
 ## 0.1.75 — moteur AxiorHub Pilote 5.6.116
 
 - Moteur 5.6.116 : les courriels volumineux et les courriels faits d’images s’ouvrent (texte aussitôt, pièces jointes une à une), « Répondre avec l’IA » guidé qui propose trois créneaux libres tirés de l’agenda sans conflit (revérifiés à l’envoi), page Courriels simplifiée (barre sur une ligne, « Classer… », « Filtrer ▾ »), messages d’erreur en clair, dossiers en cours en projets Open WebUI avec instructions remplies par AxiorHub.
