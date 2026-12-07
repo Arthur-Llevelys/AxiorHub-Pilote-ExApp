@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.77 — moteur AxiorHub Pilote 5.6.118
+
+- Moteur 5.6.118 : missions en arrière-plan qui rendent un résultat complet à valider (conclusions en Word et PDF, bordereau, pièces tamponnées, projet de message RPVA jamais envoyé ; actes ; transfert de siège), devis et factures en brouillon dans Invoice Ninja ou Indy, moteur d'IA local (Unsloth Studio sur le serveur), voix d'homme et de femme en quatre langues, « Pourquoi cette proposition ? », corrections de l'audit de la 5.6.117.
+
 ## 0.1.76 — moteur AxiorHub Pilote 5.6.117
 
 - Moteur 5.6.117 : Explorateur de fichiers (arborescence, cases, actions comme sous Windows, corbeille avec restauration, suppression définitive en deux validations), signature de plusieurs PDF (Yousign, DocuSign, Documenso, Certificat24, SignaturePDF), « Vérifier les parties » auprès des registres (Recherche d’entreprises, Infogreffe, BODACC), pièces au soutien d’un acte sur demande, courriels résumés et classés automatiquement avec annulation, avatars animés avec prénom, vue « Revue » des documents.
