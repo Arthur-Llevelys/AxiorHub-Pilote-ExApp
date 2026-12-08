@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.78 — moteur AxiorHub Pilote 5.6.119
+
+- Moteur 5.6.119 : Unsloth en quelques clics et entraînement simplifié sur le serveur, citations contrôlées avant restitution, roue crantée pour forcer l'IA, les compétences ou les connecteurs, corrections apprises du cabinet, navigateur supervisé plus sûr, accueil téléphonique avec Fonoster (essai réel à venir), volet de l'assistant allégé, « dernier courriel d'un dossier » retrouvé parmi les courriels classés, corrections de l'audit de la 5.6.118.
+
 ## 0.1.77 — moteur AxiorHub Pilote 5.6.118
 
 - Moteur 5.6.118 : missions en arrière-plan qui rendent un résultat complet à valider (conclusions en Word et PDF, bordereau, pièces tamponnées, projet de message RPVA jamais envoyé ; actes ; transfert de siège), devis et factures en brouillon dans Invoice Ninja ou Indy, moteur d'IA local (Unsloth Studio sur le serveur), voix d'homme et de femme en quatre langues, « Pourquoi cette proposition ? », corrections de l'audit de la 5.6.117.
