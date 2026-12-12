@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.79 — moteur AxiorHub Pilote 5.6.120
+
+- Moteur 5.6.120 : messagerie et agendas sans réglages techniques (Microsoft 365 et Outlook.com sans mot de passe, serveurs trouvés à partir de l'adresse, agenda Nextcloud par la page de connexion), Produire en cartes, missions guidées et documents de procédure depuis l'assistant, Situation du cabinet et du dossier, espace client (version serveur), profil Québec, accueil téléphonique et standard à règles (appel réel à venir), plusieurs postes sans serveur, recette sans IA ni Internet, corrections de l'audit de la 5.6.119.
+
 ## 0.1.78 — moteur AxiorHub Pilote 5.6.119
 
 - Moteur 5.6.119 : Unsloth en quelques clics et entraînement simplifié sur le serveur, citations contrôlées avant restitution, roue crantée pour forcer l'IA, les compétences ou les connecteurs, corrections apprises du cabinet, navigateur supervisé plus sûr, accueil téléphonique avec Fonoster (essai réel à venir), volet de l'assistant allégé, « dernier courriel d'un dossier » retrouvé parmi les courriels classés, corrections de l'audit de la 5.6.118.
