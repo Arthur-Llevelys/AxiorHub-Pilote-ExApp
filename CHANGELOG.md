@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.80 — moteur AxiorHub Pilote 5.6.121
+
+- Moteur 5.6.121 : un travail confié dès le premier lancement (Prendre en charge, Aujourd'hui devenu le bureau), le logiciel qui apprend des corrections, l'IA cadrée par le droit applicable (France, Québec et fédéral canadien, Allemagne, Espagne, Angleterre et pays de Galles, États-Unis) et par les modèles du cabinet, packs de droit, Aujourd'hui « Essentiel », réponse rédigée en direct, facturation proposée et relances graduées, signature électronique, outils de l'IA, recherches encadrées, corrections de l'audit de la 5.6.120.
+
 ## 0.1.79 — moteur AxiorHub Pilote 5.6.120
 
 - Moteur 5.6.120 : messagerie et agendas sans réglages techniques (Microsoft 365 et Outlook.com sans mot de passe, serveurs trouvés à partir de l'adresse, agenda Nextcloud par la page de connexion), Produire en cartes, missions guidées et documents de procédure depuis l'assistant, Situation du cabinet et du dossier, espace client (version serveur), profil Québec, accueil téléphonique et standard à règles (appel réel à venir), plusieurs postes sans serveur, recette sans IA ni Internet, corrections de l'audit de la 5.6.119.
