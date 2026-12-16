@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.81 — moteur AxiorHub Pilote 5.6.122
+
+- Moteur 5.6.122 : adoption (le poste d'abord, socle par défaut), Paramètres rangés par besoin, rédiger à deux dans Word, modèles d'actes du cabinet et pack de modèles fournis, Unsloth Studio moteur local par défaut, confidentialité par niveaux pour l'IA externe, « Vérifier avant remise » et relecture adverse, conduite vérifiée d'un travail, deux droits applicables, Finlande en cadrage et interface finnoise.
+
 ## 0.1.80 — moteur AxiorHub Pilote 5.6.121
 
 - Moteur 5.6.121 : un travail confié dès le premier lancement (Prendre en charge, Aujourd'hui devenu le bureau), le logiciel qui apprend des corrections, l'IA cadrée par le droit applicable (France, Québec et fédéral canadien, Allemagne, Espagne, Angleterre et pays de Galles, États-Unis) et par les modèles du cabinet, packs de droit, Aujourd'hui « Essentiel », réponse rédigée en direct, facturation proposée et relances graduées, signature électronique, outils de l'IA, recherches encadrées, corrections de l'audit de la 5.6.120.
