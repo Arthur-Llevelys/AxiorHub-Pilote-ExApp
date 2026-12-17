@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.82 — moteur AxiorHub Pilote 5.6.123
+
+- Moteur 5.6.123 : missions plus courtes et actes simples, contester une prémisse, bases juridiques en mode local strict, Discussions IA en direct, agenda en glisser-déplacer, style « Façon Apple », Chatterbox installé par boutons, fonctions activées par défaut avec le tableau « Fonctions désactivées », agendas CalDAV de tout fournisseur.
+
 ## 0.1.81 — moteur AxiorHub Pilote 5.6.122
 
 - Moteur 5.6.122 : adoption (le poste d'abord, socle par défaut), Paramètres rangés par besoin, rédiger à deux dans Word, modèles d'actes du cabinet et pack de modèles fournis, Unsloth Studio moteur local par défaut, confidentialité par niveaux pour l'IA externe, « Vérifier avant remise » et relecture adverse, conduite vérifiée d'un travail, deux droits applicables, Finlande en cadrage et interface finnoise.
