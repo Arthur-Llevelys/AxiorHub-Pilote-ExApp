@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.84 — moteur AxiorHub Pilote 5.6.125
+
+- Moteur 5.6.125 : version corrective de la 5.6.124 (installation Windows avec un nom de compte long). Aucun changement de fonction dans l'ExApp.
+
 ## 0.1.83 — moteur AxiorHub Pilote 5.6.124
 
 - Moteur 5.6.124 : audit de la 5.6.123, IA externe et recherches juridiques pseudonymisées sans jamais être empêchées, version québécoise, « Quelle IA a travaillé ? » et relance avec une autre IA, vue en direct du navigateur supervisé, appels de l'assistant vers l'avocat, pilotage de l'ordinateur, Bland par l'API classique, Finlex et CENDOJ, PolyTalk et Speakr installés par boutons.
