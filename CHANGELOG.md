@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.83 — moteur AxiorHub Pilote 5.6.124
+
+- Moteur 5.6.124 : audit de la 5.6.123, IA externe et recherches juridiques pseudonymisées sans jamais être empêchées, version québécoise, « Quelle IA a travaillé ? » et relance avec une autre IA, vue en direct du navigateur supervisé, appels de l'assistant vers l'avocat, pilotage de l'ordinateur, Bland par l'API classique, Finlex et CENDOJ, PolyTalk et Speakr installés par boutons.
+
 ## 0.1.82 — moteur AxiorHub Pilote 5.6.123
 
 - Moteur 5.6.123 : missions plus courtes et actes simples, contester une prémisse, bases juridiques en mode local strict, Discussions IA en direct, agenda en glisser-déplacer, style « Façon Apple », Chatterbox installé par boutons, fonctions activées par défaut avec le tableau « Fonctions désactivées », agendas CalDAV de tout fournisseur.
