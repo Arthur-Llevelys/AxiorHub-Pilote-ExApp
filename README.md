@@ -52,6 +52,72 @@ est testé par sa suite (classe `ExApp` de `tests/test_v5642.py`). L'image est c
 | IA | Ollama (serveur ou machine du cabinet) ou IA externe, toujours pseudonymisée |
 | Comptes | groupes `axiorhub-avocats`, `axiorhub-collaborateurs`, `axiorhub-assistants` ; utilisateur de service `axiorhub` ; paramètres IMAP |
 
+
+## Installation (complet)
+
+**Tutoriel — Installer AxiorHub Pilote ExApp et la publier sur la boutique Nextcloud**
+
+Rédigé le 19 décembre 2026, d'après le dépôt AxiorHub-Pilote-ExApp (version 0.1.85, moteur 5.6.126) et la documentation officielle de la boutique (« App Developer Guide », AppStore 5.2.1). Vérifié ce jour : l'image ghcr.io/arthur-llevelys/axiorhub-exapp:0.1.85 est publique ; les deux paquets de la boutique sont en ligne dans la version v5.6.126 et conformes (un seul dossier de tête, appinfo/info.xml).
+
+À savoir avant de commencer. L'ExApp est encore une version de développement : son installation réelle par HaRP n'a jamais été essayée (lot L2 « à qualifier »). Installez-la d'abord sur un serveur d'essai (partie A), et ne la publiez qu'ensuite (partie B). Le travail du cabinet reste sur la version serveur d'AxiorHub.
+
+Cas décrit : Nextcloud installé directement sur le serveur (Apache, sans Docker), Docker installé à côté pour les ExApps. Le guide complet est dans le dépôt : docs/INSTALLATION.md.
+
+**A1. Prérequis**
+
+Nextcloud 32 à 35, compte administrateur, application AppAPI activée (Applications › AppAPI).
+Docker Engine 25 ou plus : docker --version.
+8 Go de mémoire au moins (sans IA locale), 2 Go de disque pour l'image.
+Une IA : Ollama joignable depuis un conteneur Docker (adresse du réseau du cabinet, jamais 127.0.0.1), ou une IA externe pseudonymisée réglée ensuite dans AxiorHub.
+
+**A2. Installer HaRP (le mandataire qui pilote Docker pour Nextcloud)**
+
+sudo mkdir -p /opt/appapi-harp/certs
+sudo docker run \
+  -e HP_SHARED_KEY="une_cle_longue_et_secrete" \
+  -e NC_INSTANCE_URL="https://cloud.votre-cabinet.fr" \
+  -v /var/run/docker.sock:/var/run/docker.sock \
+  -v /opt/appapi-harp/certs:/certs \
+  --name appapi-harp -h appapi-harp \
+  --restart unless-stopped \
+  -p 127.0.0.1:8780:8780 -p 127.0.0.1:8782:8782 \
+  -d ghcr.io/nextcloud/nextcloud-appapi-harp:release
+
+Puis redirigez /exapps/ d'Apache vers HaRP (section « Configuring Your Reverse Proxy » du README de HaRP, https://github.com/nextcloud/HaRP) et rechargez Apache : sudo systemctl reload apache2.
+
+**A3. Enregistrer le démon dans Nextcloud**
+
+Paramètres d'administration › AppAPI › Enregistrer un démon, modèle « HaRP Proxy (Host) » : hôte HaRP 127.0.0.1:8780, la même clé partagée, l'adresse de Nextcloud, serveur FRP 127.0.0.1:8782. Cliquez Check connection, Register, puis dans le menu ⋯ du démon Test deploy : il doit réussir avant de continuer.
+
+**A4. Préparer les comptes**
+
+Groupes axiorhub-avocats, axiorhub-collaborateurs, axiorhub-assistants ; ajoutez-y les membres (un compte sans l'un de ces groupes n'a aucun accès ; les administrateurs de Nextcloud sont administrateurs d'AxiorHub).
+Utilisateur de service axiorhub, à qui vous partagez le dossier des dossiers clients (par exemple /Dossiers).
+
+**A5. Installer l'ExApp**
+
+Tant qu'elle n'est pas dans la boutique, en ligne de commande sur le serveur :
+
+cd /chemin/vers/nextcloud
+sudo -u www-data php occ app_api:app:register axiorhub <nom-du-démon> \
+  --info-xml https://github.com/Arthur-Llevelys/AxiorHub-Pilote-ExApp/raw/v0.1.85/appinfo/info.xml \
+  --env AXIORHUB_SERVICE_USER=axiorhub \
+  --env AXIORHUB_NEXTCLOUD_ROOT=/Dossiers \
+  --env AXIORHUB_OLLAMA_URL=http://192.168.1.20:11434 \
+  --wait-finish
+
+Remplacez <nom-du-démon> par le nom donné en A3 et l'adresse d'Ollama par la vôtre. Une fois l'ExApp dans la boutique : Applications › AxiorHub Pilote › Télécharger et activer.
+
+**A6. Premier réglage et vérifications**
+
+Ouvrez AxiorHub Pilote dans le menu supérieur de Nextcloud ; Paramètres › Connexions : messagerie, IA, agendas (chacun a son bouton de test). Commencez en mode observation, puis brouillons.
+En cas de difficulté : « Heartbeat check failed » → redirection /exapps/, clé partagée et « Test deploy » ; « Accès non autorisé » → groupes ; journaux : sudo docker logs nc_app_axiorhub.
+Notez ce qui fonctionne et ce qui coince : c'est la qualification qui manque à l'ExApp (lot QF de la 5.6.127).
+A7. Mettre à jour, sauvegarder, désinstaller
+Mise à jour : Applications › Mises à jour, ou sudo -u www-data php occ app_api:app:update axiorhub.
+Sauvegarde : le volume Docker nc_app_axiorhub_data (copie chiffrée, hors du serveur).
+Désinstallation : sudo -u www-data php occ app_api:app:unregister axiorhub — jamais --rm-data sans sauvegarde (efface toutes les données d'AxiorHub).
+
 ## Installation (résumé)
 
 1. Installer HaRP et enregistrer le démon (Paramètres d'administration › AppAPI), puis « Test deploy ».
