@@ -57,9 +57,7 @@ est testé par sa suite (classe `ExApp` de `tests/test_v5642.py`). L'image est c
 
 **Tutoriel — Installer AxiorHub Pilote ExApp et la publier sur la boutique Nextcloud**
 
-Rédigé le 19 décembre 2026, d'après le dépôt AxiorHub-Pilote-ExApp (version 0.1.85, moteur 5.6.126) et la documentation officielle de la boutique (« App Developer Guide », AppStore 5.2.1). Vérifié ce jour : l'image ghcr.io/arthur-llevelys/axiorhub-exapp:0.1.85 est publique ; les deux paquets de la boutique sont en ligne dans la version v5.6.126 et conformes (un seul dossier de tête, appinfo/info.xml).
-
-À savoir avant de commencer. L'ExApp est encore une version de développement : son installation réelle par HaRP n'a jamais été essayée (lot L2 « à qualifier »). Installez-la d'abord sur un serveur d'essai (partie A), et ne la publiez qu'ensuite (partie B). Le travail du cabinet reste sur la version serveur d'AxiorHub.
+À savoir avant de commencer. L'ExApp est encore une version de développement.
 
 Cas décrit : Nextcloud installé directement sur le serveur (Apache, sans Docker), Docker installé à côté pour les ExApps. Le guide complet est dans le dépôt : docs/INSTALLATION.md.
 
@@ -110,12 +108,18 @@ Remplacez <nom-du-démon> par le nom donné en A3 et l'adresse d'Ollama par la v
 
 **A6. Premier réglage et vérifications**
 
-Ouvrez AxiorHub Pilote dans le menu supérieur de Nextcloud ; Paramètres › Connexions : messagerie, IA, agendas (chacun a son bouton de test). Commencez en mode observation, puis brouillons.
+Ouvrez AxiorHub Pilote dans le menu supérieur de Nextcloud ; Paramètres › Connexions : messagerie, IA, agendas (chacun a son bouton de test).
+Commencez en mode observation, puis brouillons.
 En cas de difficulté : « Heartbeat check failed » → redirection /exapps/, clé partagée et « Test deploy » ; « Accès non autorisé » → groupes ; journaux : sudo docker logs nc_app_axiorhub.
+
 Notez ce qui fonctionne et ce qui coince : c'est la qualification qui manque à l'ExApp (lot QF de la 5.6.127).
-A7. Mettre à jour, sauvegarder, désinstaller
+
+**A7. Mettre à jour, sauvegarder, désinstaller**
+
 Mise à jour : Applications › Mises à jour, ou sudo -u www-data php occ app_api:app:update axiorhub.
+
 Sauvegarde : le volume Docker nc_app_axiorhub_data (copie chiffrée, hors du serveur).
+
 Désinstallation : sudo -u www-data php occ app_api:app:unregister axiorhub — jamais --rm-data sans sauvegarde (efface toutes les données d'AxiorHub).
 
 ## Installation (résumé)
@@ -133,7 +137,7 @@ Désinstallation : sudo -u www-data php occ app_api:app:unregister axiorhub — 
 4. Ouvrir **AxiorHub Pilote** dans le menu supérieur, puis **Paramètres › Connexions** : messagerie, IA, agendas ; commencer en mode
    observation.
 
-Guide complet : [docs/INSTALLATION.md](docs/INSTALLATION.md).
+**Guide complet : [docs/INSTALLATION.md](docs/INSTALLATION.md).**
 
 ## État de la version 0.1.85
 
