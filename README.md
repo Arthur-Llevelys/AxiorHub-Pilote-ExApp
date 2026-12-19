@@ -7,7 +7,7 @@ géré par Nextcloud (AppAPI). Installation depuis la boutique Nextcloud, une se
 boutique, données dans un volume persistant.
 
 > **Version de développement 0.1.85 — pour des tests seulement, pas encore pour la production.** Le contrat AppAPI est testé, mais
-> l'installation réelle par HaRP et la migration depuis une installation serveur restent à qualifier (voir « État » ci-dessous). Pour le
+> l'installation réelle par HaRP et la migration depuis une installation serveur restent à qualifier. Pour le
 > travail du cabinet, utilisez d'ici là la [version serveur d'AxiorHub](https://github.com/Arthur-Llevelys/AxiorHub-Pilote) et
 > l'application [AxiorHub Pilote pour Nextcloud](https://github.com/Arthur-Llevelys/AxiorHub-Pilote-Nextcloud).
 
@@ -55,7 +55,7 @@ est testé par sa suite (classe `ExApp` de `tests/test_v5642.py`). L'image est c
 
 ## Installation (complet)
 
-**Tutoriel — Installer AxiorHub Pilote ExApp et la publier sur la boutique Nextcloud**
+**Tutoriel — Installation AxiorHub Pilote ExApp / demande de publication sur la boutique Nextcloud en cours**
 
 À savoir avant de commencer. L'ExApp est encore une version de développement.
 
