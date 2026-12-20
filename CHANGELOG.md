@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.86 — moteur AxiorHub Pilote 5.6.127
+
+- Moteur 5.6.127 : notes sur les écritures reçues et avis de procédure, WhatsApp Business, messagerie (S/MIME ou PGP, filtres Sieve, réponse d'absence), répartiteur de l'IA locale, fiche condensée, IA locale sur un poste standard (consignes par modèle, installation en un bouton). Aucun changement de fonction dans l'ExApp.
+
 ## 0.1.85 — moteur AxiorHub Pilote 5.6.126
 
 - Moteur 5.6.126 : contrat relu rendu en révisions Word et tour de négociation, travail de nuit (revue nocturne, « Cette nuit », autonomie de confiance), textes vérifiés à la date utile et alerte sur les textes cités, mode Bunker, revue tabulaire de 500 pièces, précédents du cabinet, panneau ONLYOFFICE et Euro-Office, modèles étrangers. Aucun changement de fonction dans l'ExApp.
