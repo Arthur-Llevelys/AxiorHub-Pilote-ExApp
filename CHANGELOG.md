@@ -1,5 +1,9 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.87 — moteur AxiorHub Pilote 5.6.128
+
+- Moteur 5.6.128 : configuration intelligente de l’installation, citations et chiffres vérifiés, grille de preuve, relecture de contrat clause par clause, journal d’audit scellé, caviardages défaillants signalés, fiche société depuis les registres, page Corporate guidée, export et import des données et réglages, traduction des courriels et réponse dans leur langue. Aucun changement de fonction dans l’ExApp.
+
 ## 0.1.86 — moteur AxiorHub Pilote 5.6.127
 
 - Moteur 5.6.127 : notes sur les écritures reçues et avis de procédure, WhatsApp Business, messagerie (S/MIME ou PGP, filtres Sieve, réponse d'absence), répartiteur de l'IA locale, fiche condensée, IA locale sur un poste standard (consignes par modèle, installation en un bouton). Aucun changement de fonction dans l'ExApp.
