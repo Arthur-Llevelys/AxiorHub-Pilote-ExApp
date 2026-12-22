@@ -1,5 +1,11 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.88 — moteur AxiorHub Pilote 5.6.129
+
+- Moteur 5.6.129 : messagerie multicomptes (boîte unifiée, réponse depuis le compte qui a reçu, règles Sieve et IA par compte,
+  OpenPGP), postes reliés en un geste, serveur minimal, déontologie et preuves publiques, intégrations aux logiciels de gestion et aux IA
+  juridiques, réseaux du cabinet (publications validées une à une).
+
 ## 0.1.87 — moteur AxiorHub Pilote 5.6.128
 
 - Moteur 5.6.128 : configuration intelligente de l’installation, citations et chiffres vérifiés, grille de preuve, relecture de contrat clause par clause, journal d’audit scellé, caviardages défaillants signalés, fiche société depuis les registres, page Corporate guidée, export et import des données et réglages, traduction des courriels et réponse dans leur langue. Aucun changement de fonction dans l’ExApp.
