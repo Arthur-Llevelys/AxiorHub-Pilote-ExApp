@@ -1,5 +1,11 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.90 — moteur AxiorHub Pilote 5.6.131
+
+- Moteur 5.6.131 (version corrective) : moins de réponses inventées (température zéro et refus sur un nom inconnu avec l'IA entraînée, articles
+  et décisions nommés lus à Légifrance et Judilibre), lecture directe d'un article de Légifrance réparée, « Vérifier dans les pièces »,
+  entraînement plus sûr, agenda.
+
 ## 0.1.89 — moteur AxiorHub Pilote 5.6.130
 
 - Moteur 5.6.130 : « Mon IA entraînée sur mes données » (l'IA locale apprend les dossiers choisis ; sur un serveur, calcul fermé tant que
