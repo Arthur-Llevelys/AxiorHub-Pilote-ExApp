@@ -1,5 +1,11 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.89 — moteur AxiorHub Pilote 5.6.130
+
+- Moteur 5.6.130 : « Mon modèle de rédaction » (exemples pseudonymisés relus un par un ; aucun entraînement sans autorisation de
+  l'installateur), demandes à Haiku et Hector AI par le navigateur supervisé (texte exact montré, accord demande par demande),
+  corrections et traductions.
+
 ## 0.1.88 — moteur AxiorHub Pilote 5.6.129
 
 - Moteur 5.6.129 : messagerie multicomptes (boîte unifiée, réponse depuis le compte qui a reçu, règles Sieve et IA par compte,
