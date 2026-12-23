@@ -2,8 +2,8 @@
 
 ## 0.1.89 — moteur AxiorHub Pilote 5.6.130
 
-- Moteur 5.6.130 : « Mon modèle de rédaction » (exemples pseudonymisés relus un par un ; aucun entraînement sans autorisation de
-  l'installateur), demandes à Haiku et Hector AI par le navigateur supervisé (texte exact montré, accord demande par demande),
+- Moteur 5.6.130 : « Mon IA entraînée sur mes données » (l'IA locale apprend les dossiers choisis ; sur un serveur, calcul fermé tant que
+  l'installateur ne l'a pas autorisé), demandes à Haiku et Hector AI par le navigateur supervisé (texte exact montré, accord demande par demande),
   corrections et traductions.
 
 ## 0.1.88 — moteur AxiorHub Pilote 5.6.129
