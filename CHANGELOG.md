@@ -1,5 +1,10 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.92 — moteur AxiorHub Pilote 5.6.133
+
+- Moteur 5.6.133 : recherche du passage dans les longs documents, travail complet contrôlé avec calculs faits par le programme, navigateur
+  conduit depuis la discussion, préférences apprises appliquées après accord.
+
 ## 0.1.91 — moteur AxiorHub Pilote 5.6.132
 
 - Moteur 5.6.132 : recherche par le sens dans les pièces, fiches des dossiers préparées en arrière-plan par l'IA locale, configuration en six
