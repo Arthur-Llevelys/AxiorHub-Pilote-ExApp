@@ -1,5 +1,10 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.91 — moteur AxiorHub Pilote 5.6.132
+
+- Moteur 5.6.132 : recherche par le sens dans les pièces, fiches des dossiers préparées en arrière-plan par l'IA locale, configuration en six
+  étapes, huit pays ouverts avec leurs règles de délai (à vérifier), atelier pénal, bilan de la semaine.
+
 ## 0.1.90 — moteur AxiorHub Pilote 5.6.131
 
 - Moteur 5.6.131 (version corrective) : moins de réponses inventées (température zéro et refus sur un nom inconnu avec l'IA entraînée, articles
