@@ -1,5 +1,10 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.93 — moteur AxiorHub Pilote 5.6.134
+
+- Moteur 5.6.134 : droit lu à la source, travail contrôlé point par point, conduite d’un impayé commercial de A à Z, sept cartes de plus dans
+  Produire, meilleure recherche dans les longs documents.
+
 ## 0.1.92 — moteur AxiorHub Pilote 5.6.133
 
 - Moteur 5.6.133 : recherche du passage dans les longs documents, travail complet contrôlé avec calculs faits par le programme, navigateur

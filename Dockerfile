@@ -4,7 +4,7 @@
 FROM alpine:3.21
 
 # Version du moteur : un tag publié du dépôt AxiorHub-Pilote (le même que dans ENGINE_VERSION).
-ARG AXIORHUB_VERSION=5.6.133
+ARG AXIORHUB_VERSION=5.6.134
 ARG AXIORHUB_REPOSITORY=https://github.com/Arthur-Llevelys/AxiorHub-Pilote.git
 
 LABEL org.opencontainers.image.title="AxiorHub Pilote ExApp" \
@@ -25,7 +25,7 @@ RUN git clone --depth 1 --branch "v${AXIORHUB_VERSION}" "${AXIORHUB_REPOSITORY}"
     && cd / \
     && rm -rf /tmp/axiorhub-src /tmp/axiorhub.tar.gz \
     && python3 -m venv /opt/venv \
-    && /opt/venv/bin/pip install --no-cache-dir waitress==3.0.2 cryptography==44.0.0 \
+    && /opt/venv/bin/pip install --no-cache-dir waitress==3.0.2 cryptography==44.0.0 psycopg==3.3.11 psycopg-binary==3.3.11 \
     && apk del git
 
 COPY --chmod=755 start.sh /start.sh
