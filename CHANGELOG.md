@@ -1,5 +1,10 @@
 # Journal des versions — AxiorHub Pilote ExApp
 
+## 0.1.94 — moteur AxiorHub Pilote 5.6.135
+
+- Moteur 5.6.135 : codes officiels et jurisprudence sur le serveur, aucune règle sans texte lu, confidences retirées des écrits, réflexes
+  juridiques validés par un avocat, dix travaux fréquents et leurs modèles, dictée dans la page sans rien installer.
+
 ## 0.1.93 — moteur AxiorHub Pilote 5.6.134
 
 - Moteur 5.6.134 : droit lu à la source, travail contrôlé point par point, conduite d’un impayé commercial de A à Z, sept cartes de plus dans
